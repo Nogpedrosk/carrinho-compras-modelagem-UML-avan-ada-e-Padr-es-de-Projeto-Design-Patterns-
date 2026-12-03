@@ -1,2 +1,19 @@
-# carrinho-compras-modelagem-UML-avan-ada-e-Padr-es-de-Projeto-Design-Patterns-
-Este trabalho tem como objetivo integrar os conteúdos das Aulas 9 a 15, por meio do design e implementação de uma solução de software. O aluno deverá aplicar conceitos de modelagem UML avançada (estrutural e comportamental) e Padrões de Projeto (Design Patterns), produzindo uma documentação técnica e uma prova de conceito em código.
+# Carrinho de Compras – Padrão Strategy
+
+Prova de conceito do cálculo de frete com o padrão de projeto Strategy.
+
+## Como executar
+
+    python main.py
+    python -m unittest -v
+
+Requer apenas Python 3.8 ou superior.
+
+## Arquivos
+
+- `frete.py`: estratégias de frete
+- `carrinho.py`: produto, item e carrinho
+- `main.py`: demonstração no console
+- `test_carrinho.py`: testes automatizados
+
+Os valores de frete são fictícios, usados apenas para demonstração.

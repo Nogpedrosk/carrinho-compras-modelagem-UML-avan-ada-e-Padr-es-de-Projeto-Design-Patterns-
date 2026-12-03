@@ -1,0 +1,2 @@
+# carrinho-compras-modelagem-UML-avan-ada-e-Padr-es-de-Projeto-Design-Patterns-
+Este trabalho tem como objetivo integrar os conteúdos das Aulas 9 a 15, por meio do design e implementação de uma solução de software. O aluno deverá aplicar conceitos de modelagem UML avançada (estrutural e comportamental) e Padrões de Projeto (Design Patterns), produzindo uma documentação técnica e uma prova de conceito em código.
